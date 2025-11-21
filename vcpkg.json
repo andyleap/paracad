@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "paracad",
+  "version": "1.0.0",
+  "description": "Parametric CAD tool for 3D-printable parts",
+  "homepage": "https://github.com/andyleap/paracad",
+  "license": "MIT",
+  "supports": "windows | linux | osx",
+  "dependencies": [
+    "glfw3",
+    "glad",
+    "glm",
+    {
+      "name": "imgui",
+      "features": ["docking-experimental", "glfw-binding", "opengl3-binding"]
+    },
+    "sol2",
+    "lua",
+    "catch2",
+    "manifold",
+    "lib3mf",
+    "nativefiledialog-extended"
+  ]
+}
